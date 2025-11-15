@@ -1,0 +1,9 @@
+spacy>=3.5.0 
+streamlit
+networkx
+pyvis
+pandas
+pytest
+ipython
+jupyter
+python-dotenv
